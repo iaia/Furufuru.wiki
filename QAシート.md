@@ -1,4 +1,5 @@
 - Activityが起動したとき、サービス通知が来てること
 - Activity起動中に振るとIssueActivityが立ち上がること
+- IssueActivity起動中に振ったときにもう一度IssueActivityが立ち上がらないこと
 - IssueActivityをキャンセル(戻るなど)した場合、再度サービス通知が来てること
 - IssueActivityからissueの送信後にもとのActivityに戻ること
